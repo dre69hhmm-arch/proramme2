@@ -11,27 +11,27 @@ while True:
        b= (input("veuillez vous saisir le 2ème nombre "))
        if b=="stop":
          break
-         b = float(b)  
+       b= float(b)  
     except:
         print("écris seulement des chiffres")
         continue
     reponse=input("quelle opération dont tu veux l'exécuter(+  /  -   *  )")
     reponse=reponse.strip().lower().replace(" ","")
+    if reponse=="stop":
+       break
     if reponse=="+":
-        print(float(a+b))
+        print(a+b)
     elif reponse=="/":
-        if  b==0:
+         if  b==0:
             print("error")
-        else:
-            print(float(a/b))
+         else:
+            print(a/b)
     elif reponse=="-":
-        print(float(a-b))
+        print(a-b)
     elif reponse=="*":
-        print(float(a*b))
+        print(a*b)
     else:
         print("opération inconnue")
 
-
-                
 ``` python
 
